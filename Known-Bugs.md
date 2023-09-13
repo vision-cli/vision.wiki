@@ -1,4 +1,4 @@
-### 2023-07-31
+## 2023-07-31
 
 - Default values aren't used even if they are available
 	- `vision` Did not choose default `master` branch
@@ -17,7 +17,7 @@
 	- Also change name of `var.deletion_protection`
 ------
 
-### 2023-08-03
+## 2023-08-03
 
 - Missing instruction when running `vision gcp --help`
 	- "Go to Google OAuth credentials the `redirect URI`"
@@ -34,13 +34,13 @@ projects/XXX/locations/global/workloadIdentityPools/github-pool/providers/github
 
 ---
 
-### 2023-08-22
+## 2023-08-22
 
 - [Possible bug] Vision incorrectly states path inside [service] gateway config yaml
 
 ---
 
-### 2023-08-24
+## 2023-08-24
 
 - When creating a new service, Vision should front load the gateway yaml routes with `/api/`
 - `vision service` - Should we have Vision automatically run `make proto` and `make proxy` or should it be a documentation thing?
@@ -77,7 +77,7 @@ token_format: access_token
 
 ---
 
-### 2023-08-25
+## 2023-08-25
 
 - `libs/go/persistence/jsonb/jsonb_bench_test.go:14` Vision doesn't update the test with the correct database name for the project. It is currently hard-coded to use `cerebro_apps`
 - `vision service create myservice` 
@@ -86,8 +86,14 @@ token_format: access_token
 
 ---
 
-### 2023-09-13
+## 2023-09-13
 
-- using the `example_model.yml` does not provide a project name, even though the `project` field is populated
-    - intended behaviour
-    dfdfd
+### Using the `example_model.yml` does not provide a project name, even though the `project` field is populated
+Intended behaviour:
+
+- when creating a project with the template model `vision project create -t example_model.yml`, vision should create a project using the details found in the YAML file. 
+
+Actual behaviour
+
+
+   
