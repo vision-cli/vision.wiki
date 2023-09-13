@@ -21,3 +21,5 @@ vision service create -n auth user-auth
 
 vision service create -n content content-management
 ```
+<img width="261" alt="Screenshot 2023-09-13 at 17 04 09" src="https://github.com/vision-cli/vision/assets/91621852/1a005dac-51b9-423f-a4a7-70bcc0c44e91">
+
