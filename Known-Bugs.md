@@ -83,3 +83,9 @@ token_format: access_token
 - `vision service create myservice` 
 	- does not auto populate gateway service with `MyserviceHost` environment variable in `config.go` 
 	- Does not automatically populate `gateway/handlers.go` with the `myserviceproto.RegisterMyserviceHandlerFromEndpoint()` function
+
+---
+
+### 2023-09-13
+
+- using the `example_model.yml` does not provide a project name, even though the `project` field is populateed
