@@ -88,4 +88,6 @@ token_format: access_token
 
 ### 2023-09-13
 
-- using the `example_model.yml` does not provide a project name, even though the `project` field is populateed
+- using the `example_model.yml` does not provide a project name, even though the `project` field is populated
+    - intended behaviour
+    dfdfd
