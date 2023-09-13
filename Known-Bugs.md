@@ -95,5 +95,5 @@ Intended behaviour:
 
 Actual behaviour
 
-
+- Vision throws the following error `FATAL!   missing project name` and quits
    
